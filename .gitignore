@@ -1,0 +1,9 @@
+*.log
+*.tmp
+*.bak
+GoLandProjects/
+__pycache__/
+*.pyc
+*.pyo
+*.swp
+.DS_Store
